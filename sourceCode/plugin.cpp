@@ -18,9 +18,6 @@ public:
     {
         if(!registerScriptStuff())
             throw std::runtime_error("failed to register script stuff");
-
-        setExtVersion("ICP (iterative closest point algorithm) Plugin");
-        setBuildDate(BUILD_DATE);
     }
 
     void match(match_in *in, match_out *out)
