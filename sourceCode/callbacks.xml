@@ -17,7 +17,7 @@
             </param>
         </params>
         <return>
-            <param name="m" type="table" item-type="float">
+            <param name="m" type="float[12]">
                 <description>transformation matrix (12 elements)</description>
             </param>
         </return>
@@ -36,7 +36,7 @@
             </param>
         </params>
         <return>
-            <param name="m" type="table" item-type="float">
+            <param name="m" type="float[12]">
                 <description>transformation matrix (12 elements)</description>
             </param>
         </return>

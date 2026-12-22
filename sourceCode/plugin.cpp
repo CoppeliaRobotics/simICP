@@ -33,7 +33,6 @@ public:
         IcpPointToPlane icp(modl.data(), modl.size() / 3, 3);
         icp.fit(tmpl.data(), tmpl.size() / 3, R, t, in->outlier_treshold);
 
-        out->m.resize(12);
         for(int row = 0; row < 3; row++)
         {
             for(int j = 0; j < 3; j++)
