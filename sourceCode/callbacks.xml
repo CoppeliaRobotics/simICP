@@ -13,7 +13,7 @@
                 <description>handle to template point cloud (template will be the part to register to the model)</description>
             </param>
             <param name="outlier_treshold" type="float" default="-1">
-                <description>outlier treshold (-1 = no treshold)</description>
+                <description>outlier threshold (-1 = no threshold)</description>
             </param>
         </params>
         <return>
@@ -32,7 +32,7 @@
                 <description>handle to template point cloud (template will be the part to register to the model)</description>
             </param>
             <param name="outlier_treshold" type="float" default="-1">
-                <description>outlier treshold (-1 = no treshold)</description>
+                <description>outlier threshold (-1 = no threshold)</description>
             </param>
         </params>
         <return>

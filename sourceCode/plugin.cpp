@@ -25,7 +25,7 @@ public:
         std::vector<double> modl = sim::getPointCloudPoints(in->model_handle);
         std::vector<double> tmpl = sim::getPointCloudPoints(in->template_handle);
         if(modl.empty()) throw std::runtime_error("model point cloud empty");
-        if(tmpl.empty()) throw std::runtime_error("model point cloud empty");
+        if(tmpl.empty()) throw std::runtime_error("template point cloud empty");
 
         Matrix R = Matrix::eye(3);
         Matrix t(3,1);
